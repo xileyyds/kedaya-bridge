@@ -1,0 +1,13 @@
+{
+  "name": "kedaya-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js",
+    "serve": "node src/server.js",
+    "status": "node src/cli.js status",
+    "info": "node src/cli.js info",
+    "claim": "node src/cli.js claim"
+  }
+}
